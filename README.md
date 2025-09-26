@@ -7,18 +7,18 @@ It uses TF-IDF Vectorization + Cosine Similarity on a dataset of movies to sugge
 
 
 
-📝 Features
-🔍 Search for one or multiple movies to get recommendations.
-🎭 Filter by genre.
-📅 Filter by release year range (if available).
-🧠 Uses TF-IDF + cosine similarity for smart recommendations.
+Features:
+Search for one or multiple movies to get recommendations.
+Filter by genre.
+Filter by release year range (if available).
+Uses TF-IDF + cosine similarity for smart recommendations.
 
 🛠️ Tech Stack
 
-Python
-Streamlit
-Pandas / NumPy
-Scikit-learn (TfidfVectorizer, Cosine Similarity)
+Python,
+Streamlit,
+Pandas / NumPy,
+Scikit-learn (TfidfVectorizer, Cosine Similarity).
 
 🚦 Getting Started
 1. Clone the repo
@@ -31,17 +31,18 @@ pip install -r requirements.txt
 3. Run the app
 streamlit run streamlit_app.py
 
-📂 Dataset
+ 
+Dataset
 The app expects a movies.csv file with columns such as:
 
-title
-genres
-keywords
-tagline
-cast
-director
-release_year (optional)
-vote_average (optional)
+title,
+genres,
+keywords,
+tagline,
+cast,
+director,
+release_year (optional),
+vote_average (optional).
 
 🌐 Deployment
 The app is live here 👉 https://movie-recommender-with-ml-hvscpbemomxecbxqzomuhs.streamlit.app/
